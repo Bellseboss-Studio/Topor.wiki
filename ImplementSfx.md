@@ -9,7 +9,7 @@ Para un ejemplo, vamos a usar el evento de cuando tocamos la pantalla durante el
 
 ## Eventos dentro de Unity
 
-![EventosTouchTopo](/images/EventosTouchTopo.png)
+![EventosTouchTopo](images/EventosTouchTopo.png)
 
 ### Hay topo
 
